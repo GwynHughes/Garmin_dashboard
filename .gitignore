@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+data/
+*.db
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+sync_state.json
+*.pyc

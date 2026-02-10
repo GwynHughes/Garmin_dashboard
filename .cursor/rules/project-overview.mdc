@@ -1,0 +1,12 @@
+---
+description: Fitness dashboard project context and phase discipline
+alwaysApply: true
+---
+
+# Fitness Dashboard – Project Context
+
+- **Goal:** Holistic fitness snapshot from Intervals.icu (fitness), Garmin (sleep), MyFitnessPal (nutrition); HTML web app with 2 years history, predictions, and AI recommendations.
+- **Phase:** Do not start implementation (Phase 2) until all project skills in `.cursor/skills/` are developed with the project owner (Phase 1). See `.cursor/PLAN.md` for phases and data sources.
+- **Key metrics:** Bench/Pull-up 1RM predictions; 5 km and 10 km PB and best-effort predictions; plus suggested metrics in the plan.
+- **Garmin:** Use the [python-garminconnect](https://github.com/cyberjunky/python-garminconnect) library; auth via Garth, tokens in `~/.garminconnect`.
+- When adding features or APIs, align with the **api-expert**, **fitness-expert**, **sleep-expert**, and **nutrition-expert** skills once they are defined.

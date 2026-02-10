@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Fitness Dashboard</h1>
+    <p>Intervals.icu · Garmin · MyFitnessPal</p>
+  </header>
+  <main>
+    <section id="summary" class="card">
+      <h2>Summary (last 30 days)</h2>
+      <div id="summary-content">Loading…</div>
+    </section>
+    <section id="recommendations" class="card">
+      <h2>Recommendations</h2>
+      <ul id="rec-list"></ul>
+    </section>
+    <section class="card">
+      <h2>Drill-down</h2>
+      <p>Use the API and database to add date filters and detailed views. Data: <code>GET /api/summary</code>.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+---
+description: Data storage and SQL style for fitness dashboard
+globs: "**/*.sql,**/*.py"
+alwaysApply: false
+---
+
+# Data & SQL Style
+
+- **Historical range:** Support up to 2 years of data where APIs allow; design schema for daily (or finer) granularity per source.
+- **SQL formatting:** Use leading commas to the left (Snowflake-style). Comma at end of previous line, not start of next.
+
+```sql
+SELECT
+    id
+  , recorded_at
+  , source
+  , metric_name
+  , value
+  , unit
+FROM metrics
+WHERE recorded_at >= DATEADD(year, -2, CURRENT_DATE())
+ORDER BY recorded_at DESC
+```
+
+- **Identifiers:** Prefer snake_case for tables and columns. Keep source names consistent (e.g. `intervals_icu`, `garmin`, `myfitnesspal`).

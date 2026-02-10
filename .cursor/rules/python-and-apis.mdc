@@ -1,0 +1,23 @@
+---
+description: Python and API integration standards for this project
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Python & API Conventions
+
+- Use Python 3.x; prefer type hints and clear module boundaries for API clients vs. app logic.
+- **Secrets:** Never commit credentials. Use environment variables or a secret manager; document required env vars in README or `.env.example`.
+- **APIs:** Rate-limit and retry with backoff; log failures and sync state so runs are idempotent where possible. Follow the **api-expert** skill once defined.
+- **Garmin:** Use `garminconnect` (pip); initialize with `Garmin(email, password)` from env; call `login()` before other methods. See PLAN.md for repo link.
+- **SQL (if used):** Use leading commas to the left (Snowflake-style). Example:
+
+```sql
+SELECT
+    date
+  , source
+  , metric
+  , value
+FROM fitness_metrics
+WHERE user_id = :user_id
+```
